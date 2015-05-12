@@ -26,8 +26,8 @@
 
 <div id="structure">
      <h4>Structure</h4>
-<div id="model">
-     <h5>Les models</h5>
+
+     <h5 id="model">Les models</h5>
      <p>La nomenclature est: nom_du_models(pluriel)Model.php</p>
      <ul>
         <li>membresModel.php</li>
@@ -39,7 +39,6 @@
         <li>avisModel.php</li>
         <li>newslettesModel.php</li>
      </ul>
-</div>
      <h5 id="controller">Les controllers</h5>
      <p>La nomenclature est: nom_du_controllers(pluriel)Controller.php</p>
      <ul>
