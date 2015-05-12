@@ -36,6 +36,7 @@
         <li>public</li>
            <ul>
                <li>css</li>
+               <li>img</li>
            </ul>
      </ul>
 
