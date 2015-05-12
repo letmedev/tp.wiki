@@ -4,7 +4,13 @@
 
 <ul>
      <li><a href="#bdd">Base de données</a></li>
-     <li><a href="#structure">Structure</a></li>
+     <li>
+         <a href="#structure">Structure</a>
+         <ul>
+             <li>Les models</li>
+             <li>Les controllers</li>
+         </ul>
+     </li>
      <li><a href=""></a></li>
      <li><a href=""></a></li>
 </ul>
