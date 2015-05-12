@@ -7,6 +7,7 @@
      <li>
          <a href="#structure">Structure</a>
          <ul>
+             <li><a href="#repository">Les repertoires</a></li>
              <li><a href="#model">Les models</a></li>
              <li><a href="#controller">Les controllers</a></li>
              <li><a href="#views">Les vues</a></li>
@@ -27,6 +28,17 @@
 <div id="structure">
      <h4>Structure</h4>
 
+     <h5 id="repository">Les repertoires</h5>
+     <ul>
+        <li>models</li>
+        <li>controllers</li>
+        <li>views</li>
+        <li>public</li>
+           <ul>
+               <li>css</li>
+           </ul>
+     </ul>
+
      <h5 id="model">Les models</h5>
      <p>La nomenclature est: nom_du_models(pluriel)Model.php</p>
      <ul>
@@ -39,6 +51,7 @@
         <li>avisModel.php</li>
         <li>newslettesModel.php</li>
      </ul>
+
      <h5 id="controller">Les controllers</h5>
      <p>La nomenclature est: nom_du_controllers(pluriel)Controller.php</p>
      <ul>
@@ -51,7 +64,6 @@
         <li>avisController.php</li>
         <li>newslettesController.php</li>
      </ul>
-
 
      <h5 id="views">Les vues</h5>
      <p>La nomenclature est: nom_de_la_vues(pluriel)Views.php</p>
