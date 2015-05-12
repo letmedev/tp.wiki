@@ -7,8 +7,8 @@
      <li>
          <a href="#structure">Structure</a>
          <ul>
-             <li>Les models</li>
-             <li>Les controllers</li>
+             <li><a href="#model">Les models</a></li>
+             <li><a href="#controller">Les controllers</a></li>
          </ul>
      </li>
      <li><a href=""></a></li>
@@ -24,7 +24,7 @@
 
 <div id="structure">
      <h4>Structure</h4>
-     <h5>Les models</h5>
+     <h5 id="model">Les models</h5>
      <p>La nomenclature est: nom_du_model(pluriel)Model.php</p>
      <ul>
         <li>membresModel.php</li>
@@ -37,7 +37,7 @@
         <li>newslettesModel.php</li>
      </ul>
 
-     <h5>Les controllers</h5>
+     <h5 id="controller">Les controllers</h5>
      <p>La nomenclature est: nom_du_controller(pluriel)Controller.php</p>
      <ul>
         <li>membresController.php</li>
