@@ -10,6 +10,7 @@
              <li><a href="#model">Les models</a></li>
              <li><a href="#controller">Les controllers</a></li>
              <li><a href="#views">Les vues</a></li>
+             <li><a href="#namespace">Les namespaces</a></li>
          </ul>
      </li>
      <li><a href=""></a></li>
@@ -65,6 +66,18 @@
         <li>newslettesViews.php</li>
      </ul>
 
+     <h5 id="namespace">Les namespaces</h5>
+     <p>La nomenclature est: </p>
+     <ul>
+        <li>membresViews.php</li>
+        <li>sallesViews.php</li>
+        <li>produitsViews.php</li>
+        <li>promotionsViewsphp</li>
+        <li>commandesViews.php</li>
+        <li>details_commandesViews.php</li>
+        <li>avisViews.php</li>
+        <li>newslettesViews.php</li>
+     </ul>
 
 </div>
 
