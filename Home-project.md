@@ -3,7 +3,12 @@
 <h3>Sommaire</h3>
 
 <ul>
-     <li><a href="#bdd">Base de données</a></li>
+     <li>
+         <a href="#bdd">Base de données</a>
+         <ul>
+             <li>Type de connexion</li>
+         </ul>
+     </li>
      <li>
          <a href="#structure">Structure</a>
          <ul>
@@ -22,6 +27,10 @@
      <h4>Base de données</h4>
      <p>
         La base de données est heberger par Guillaume, les identifiants sont dans le fichier envoyer par email.
+     </p>
+     <h5>Type de connexion</h5>
+     <p>
+       Nous utiliserons PDO pour gérer la base de données
      </p>
 </div>
 <hr />
