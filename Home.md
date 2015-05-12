@@ -27,7 +27,8 @@
         <li>promotionsModel.php</li>
         <li>commandesModel.php</li>
         <li>details_commandesModel.php</li>
-        <li>avisModel</li>
+        <li>avisModel.php</li>
+        <li>newslettesModel.php</li>
      </ul>
 
 </div>
