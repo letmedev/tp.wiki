@@ -10,7 +10,9 @@
 </ul>
 
 <div id="bdd">
-
+     <p>
+        La base de données est heberger par Guillaume, les identifiants sont dans le fichier envoyer par email.
+     </p>
 </div>
 
 <div id="structure">
