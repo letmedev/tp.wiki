@@ -32,7 +32,7 @@
      </ul>
 
      <h5>Les controllers</h5>
-     <p>La nomenclature est: nom_du_model(pluriel)Controller.php</p>
+     <p>La nomenclature est: nom_du_controller(pluriel)Controller.php</p>
      <ul>
         <li>membresController.php</li>
         <li>sallesController.php</li>
