@@ -31,6 +31,19 @@
         <li>newslettesModel.php</li>
      </ul>
 
+     <h5>Les controllers</h5>
+     <p>La nomenclature est: nom_du_model(pluriel)Controller.php</p>
+     <ul>
+        <li>membresController.php</li>
+        <li>sallesController.php</li>
+        <li>produitsController.php</li>
+        <li>promotionsController.php</li>
+        <li>commandesController.php</li>
+        <li>details_commandesController.php</li>
+        <li>avisController.php</li>
+        <li>newslettesController.php</li>
+     </ul>
+
 </div>
 
 
