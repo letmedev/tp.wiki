@@ -19,5 +19,28 @@
 <div id="structure">
      <h4>Structure</h4>
      <h5>Les models</h5>
+     <p>La nomenclature est: nom_du_model(pluriel)Model.php</p>
+     <ul>
+        <li>membresModel.php</li>
+        <li>sallesModel.php</li>
+        <li>produitsModel.php</li>
+        <li>promotionsModel.php</li>
+        <li>commandesModel.php</li>
+        <li>details_commandesModel.php</li>
+        <li>avisModel</li>
+     </ul>
 
 </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
