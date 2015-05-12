@@ -17,7 +17,7 @@
      <li><a href=""></a></li>
      <li><a href=""></a></li>
 </ul>
-
+<hr />
 <div id="bdd">
      <h4>Base de données</h4>
      <p>
