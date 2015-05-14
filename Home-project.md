@@ -52,6 +52,9 @@
      <h5 id="model">Les models</h5>
      <p>La nomenclature est: nom_du_models(pluriel)Model.php</p>
      <ul>
+         <li>superModel.php</li>
+     </ul>
+     <ul>
         <li>membresModel.php</li>
         <li>sallesModel.php</li>
         <li>produitsModel.php</li>
@@ -64,6 +67,9 @@
 
      <h5 id="controller">Les controllers</h5>
      <p>La nomenclature est: nom_du_controllers(pluriel)Controller.php</p>
+     <ul>
+        <li>superController</li>
+     </ul>
      <ul>
         <li>membresController.php</li>
         <li>sallesController.php</li>
