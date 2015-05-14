@@ -39,9 +39,9 @@
 
      <h5 id="repository">Les repertoires</h5>
      <ul>
-        <li>models</li>
-        <li>controllers</li>
-        <li>views</li>
+        <li>model</li>
+        <li>controller</li>
+        <li>view</li>
         <li>public</li>
            <ul>
                <li>css</li>
